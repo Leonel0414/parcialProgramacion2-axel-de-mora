@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>ParcialSemestre2_Axel_De_Mora_</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CV.LogicaNegocio\CV.LogicaNegocio.csproj" />
+    <ProjectReference Include="..\CV.Repositorios\CV.Repositorios.csproj" />
+    <ProjectReference Include="..\Entities\CV.Entities.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CV.LogicaNegocio/CV.LogicaNegocio.csproj" />
+  <Project Path="CV.Repositorios/CV.Repositorios.csproj" />
+  <Project Path="Entities/CV.Entities.csproj" />
+  <Project Path="ParcialSemestre2(Axel De Mora)/CV.Frm.csproj" />
+</Solution>
